@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2
+Historical area mean (baseline),238.795,378.129,0.7489
+Decision Tree,91.859,167.501,0.9507
+Random Forest,77.687,151.66,0.9596

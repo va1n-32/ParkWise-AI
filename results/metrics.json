@@ -1,0 +1,100 @@
+{
+  "best_model": "Random Forest",
+  "records_after_cleaning": 35116,
+  "train_rows": 28020,
+  "test_rows": 7096,
+  "train_last_date": "2016-12-02 15:31:52",
+  "test_first_date": "2016-12-02 15:58:52",
+  "metrics": {
+    "Historical area mean (baseline)": {
+      "MAE": 238.795,
+      "RMSE": 378.129,
+      "R2": 0.7489
+    },
+    "Decision Tree": {
+      "MAE": 91.859,
+      "RMSE": 167.501,
+      "R2": 0.9507
+    },
+    "Random Forest": {
+      "MAE": 77.687,
+      "RMSE": 151.66,
+      "R2": 0.9596
+    }
+  },
+  "parking_areas": [
+    "BHMBCCMKT01",
+    "BHMBCCPST01",
+    "BHMBCCSNH01",
+    "BHMBCCTHL01",
+    "BHMBRCBRG01",
+    "BHMBRCBRG02",
+    "BHMBRCBRG03",
+    "BHMBRTARC01",
+    "BHMEURBRD01",
+    "BHMEURBRD02",
+    "BHMMBMMBX01",
+    "BHMNCPHST01",
+    "BHMNCPLDH01",
+    "BHMNCPNHS01",
+    "BHMNCPNST01",
+    "BHMNCPPLS01",
+    "BHMNCPRAN01",
+    "Broad Street",
+    "Bull Ring",
+    "NIA Car Parks",
+    "NIA North",
+    "NIA South",
+    "Others-CCCPS105a",
+    "Others-CCCPS119a",
+    "Others-CCCPS133",
+    "Others-CCCPS135a",
+    "Others-CCCPS202",
+    "Others-CCCPS8",
+    "Others-CCCPS98",
+    "Shopping"
+  ],
+  "capacities": {
+    "BHMBCCMKT01": 577,
+    "BHMBCCPST01": 317,
+    "BHMBCCSNH01": 863,
+    "BHMBCCTHL01": 387,
+    "BHMBRCBRG01": 1010,
+    "BHMBRCBRG02": 1194,
+    "BHMBRCBRG03": 849,
+    "BHMBRTARC01": 496,
+    "BHMEURBRD01": 470,
+    "BHMEURBRD02": 220,
+    "BHMMBMMBX01": 687,
+    "BHMNCPHST01": 1200,
+    "BHMNCPLDH01": 720,
+    "BHMNCPNHS01": 500,
+    "BHMNCPNST01": 485,
+    "BHMNCPPLS01": 450,
+    "BHMNCPRAN01": 600,
+    "Broad Street": 690,
+    "Bull Ring": 3053,
+    "NIA Car Parks": 1268,
+    "NIA North": 480,
+    "NIA South": 788,
+    "Others-CCCPS105a": 2009,
+    "Others-CCCPS119a": 2803,
+    "Others-CCCPS133": 4675,
+    "Others-CCCPS135a": 3883,
+    "Others-CCCPS202": 2937,
+    "Others-CCCPS8": 1322,
+    "Others-CCCPS98": 3103,
+    "Shopping": 1920
+  },
+  "available_months": [
+    10,
+    11,
+    12
+  ],
+  "time_range": [
+    "2016-10-04 07:46:28",
+    "2016-12-19 16:30:35"
+  ],
+  "data_source": "UCI Parking Birmingham (Stolfi, 2017)",
+  "limitations": "Historical estimates only; no real-time sensor information."
+}
